@@ -1,0 +1,10 @@
+[package]
+name = "service-token"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Claim-lifecycle service functions for Block OS (token-crypto + domain-token)."
+
+[dependencies]
+token-crypto  = { workspace = true }
+domain-token  = { workspace = true }

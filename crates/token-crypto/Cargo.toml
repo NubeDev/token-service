@@ -1,0 +1,13 @@
+[package]
+name = "token-crypto"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Shared cryptographic primitives for claim and owner tokens (Block OS)."
+
+[dependencies]
+rand    = { workspace = true }
+sha2    = { workspace = true }
+subtle  = { workspace = true }
+base64  = { workspace = true }
+hex     = { workspace = true }

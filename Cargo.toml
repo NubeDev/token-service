@@ -1,0 +1,25 @@
+[workspace]
+members = [
+  "crates/token-crypto",
+  "crates/domain-token",
+  "crates/service-token",
+]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+
+[workspace.dependencies]
+token-crypto  = { path = "crates/token-crypto" }
+domain-token  = { path = "crates/domain-token" }
+service-token = { path = "crates/service-token" }
+
+rand     = "0.9"
+sha2     = "0.10"
+subtle   = "2"
+base64   = "0.22"
+hex      = "0.4"
+serde    = { version = "1", features = ["derive"] }
+thiserror = "1"

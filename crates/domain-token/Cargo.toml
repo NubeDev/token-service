@@ -1,0 +1,10 @@
+[package]
+name = "domain-token"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Claim-state domain types and the ClaimStore trait (Block OS)."
+
+[dependencies]
+serde     = { workspace = true }
+thiserror = { workspace = true }
