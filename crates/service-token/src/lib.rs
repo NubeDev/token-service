@@ -1,7 +1,7 @@
 //! Claim-lifecycle service functions — transport-agnostic business logic.
 //!
-//! All functions are generic over `S: ClaimStore` so neither `blockd` nor
-//! `block-agent` leaks storage-layer types into this crate. Each consumer
+//! All functions are generic over `S: ClaimStore` so neither `rubixd` nor
+//! `rubix-agent` leaks storage-layer types into this crate. Each consumer
 //! implements [`ClaimStore`] for its own state struct and calls these
 //! functions from its handlers.
 //!

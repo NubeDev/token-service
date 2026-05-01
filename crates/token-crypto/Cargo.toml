@@ -3,7 +3,7 @@ name = "token-crypto"
 version.workspace = true
 edition.workspace = true
 license.workspace = true
-description = "Shared cryptographic primitives for claim and owner tokens (Block OS)."
+description = "Shared cryptographic primitives for claim and owner tokens (Rubix)."
 
 [dependencies]
 rand    = { workspace = true }

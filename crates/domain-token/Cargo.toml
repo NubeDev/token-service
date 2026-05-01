@@ -3,7 +3,7 @@ name = "domain-token"
 version.workspace = true
 edition.workspace = true
 license.workspace = true
-description = "Claim-state domain types and the ClaimStore trait (Block OS)."
+description = "Claim-state domain types and the ClaimStore trait (Rubix)."
 
 [dependencies]
 serde     = { workspace = true }

@@ -1,7 +1,7 @@
 //! Claim-state domain types and the [`ClaimStore`] abstraction.
 //!
 //! This crate is intentionally dependency-light — no I/O, no tokio, no
-//! HTTP. Both `blockd` and `block-agent` implement [`ClaimStore`] against
+//! HTTP. Both `rubixd` and `rubix-agent` implement [`ClaimStore`] against
 //! their own storage backends; `service-token` drives the state machine
 //! through that trait.
 
@@ -48,7 +48,7 @@ pub fn map_claim_status(state: ClaimState) -> ClaimStatus {
 ///
 /// Implementors hold all state transitions — `service-token` only
 /// drives the business rules without touching storage directly.
-/// Both `blockd` (`AppState`) and `block-agent` implement this trait
+/// Both `rubixd` (`AppState`) and `rubix-agent` implement this trait
 /// against their own backends.
 pub trait ClaimStore {
     /// The concrete error type returned by all storage operations.

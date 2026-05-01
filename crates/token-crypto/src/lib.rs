@@ -1,4 +1,4 @@
-//! Cryptographic primitives shared by both `blockd` and `block-agent`.
+//! Cryptographic primitives shared by both `rubixd` and `rubix-agent`.
 //!
 //! All tokens are 32 bytes of OS-backed randomness, base64url-encoded
 //! (no padding, 43 chars). On disk we store only the SHA-256 hex digest
